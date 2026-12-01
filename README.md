@@ -3,7 +3,7 @@
 Tabular Q-learning simulation, interactive Streamlit dashboard, and experiment suite for autonomous package pickup and delivery (`S -> P -> G`) across deterministic grid maps while avoiding walls (`#`) and hazardous cells (`D`).
 
 ## Repository
-- GitHub: `https://github.com/vinhnt21/ain-projects/tree/main/project-09-delivery-agent`
+- GitHub: `https://github.com/DoLinh-25/61FIT3AIN-TUT01_G04_P09`
 
 ## Environment & Requirements
 - **Python version:** Python 3.11 (tested with Python 3.11.9 on Windows 64-bit)
