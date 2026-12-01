@@ -1,0 +1,11 @@
+Scenario,Policy,Map,Reward,Delivery rate (%),Pickup rate (%),Mean steps,Mean return,Danger rate (%)
+N1,Trained,easy,default,100.0,100.0,10.0,15.0,0.0
+N1,Random,easy,default,76.66666666666667,100.0,159.8,-189.33333333333334,0.0
+D1,Trained,hard,default,100.0,100.0,46.0,-21.0,0.0
+D1,Random,hard,default,0.0,0.0,609.0333333333333,-1164.9333333333334,50.0
+D2,Trained,medium,default,100.0,100.0,15.0,10.0,0.0
+D2,Random,medium,default,16.666666666666664,40.0,120.2,-195.26666666666668,80.0
+F1,Trained,medium,bad_reward,0.0,0.0,378.0,366.0,100.0
+F1,Random,medium,bad_reward,46.666666666666664,83.33333333333334,300.26666666666665,1.4333333333333333,86.66666666666667
+X1,Trained,medium,improved_reward,100.0,100.0,15.0,18.0,0.0
+X1,Random,medium,improved_reward,13.333333333333334,40.0,121.53333333333333,-205.2,83.33333333333334

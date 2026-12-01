@@ -1,0 +1,10 @@
+Map,Reward preset,delivered_mean,delivered_sd,steps_mean,steps_sd,reward_mean,reward_sd,n
+Easy,bad_reward,60.0,50.26246899500345,121.2,139.7296638061096,56.6,69.8648319030548,20
+Easy,default,100.0,0.0,10.0,0.0,15.0,0.0,20
+Easy,improved_reward,100.0,0.0,10.0,0.0,23.0,0.0,20
+Hard,bad_reward,0.0,0.0,792.0,0.0,771.0,0.0,20
+Hard,default,100.0,0.0,46.0,0.0,-21.0,0.0,20
+Hard,improved_reward,100.0,0.0,46.0,0.0,-13.0,0.0,20
+Medium,bad_reward,5.0,22.360679774997894,359.85,81.16926758324236,347.75,81.61648117874233,20
+Medium,default,100.0,0.0,15.0,0.0,10.0,0.0,20
+Medium,improved_reward,100.0,0.0,15.0,0.0,18.0,0.0,20
